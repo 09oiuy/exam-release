@@ -1,22 +1,22 @@
 {
-  "version": "4.6.9",
-  "note": "· 修复手机端点击官方网站 / 更新地址后返回键直接退出到桌面的问题，外链改为调用系统浏览器打开，应用内可正常返回\n· 统一外部链接打开方式，其他跳转外链同样不会离开应用页面\n· 手机端底部导航调整：「我的」移到「题库管理」之后，桌面端菜单顺序保持不变",
-  "published_at": "2026-12-28T09:52:17Z",
+  "version": "4.6.10",
+  "note": "· 清理重复入口：个人中心「系统管理」里的「题库管理」与顶部导航重复，已移除，仅保留导航与首页快捷入口\n· 复查并归并其他重复的功能跳转，避免同一页面出现两个以上入口",
+  "published_at": "2026-12-28T10:01:20Z",
   "windows": {
-    "version": "4.6.9",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.9/ExamSetup-4.6.9.exe",
-    "sha256": "caba4357d6f165407b3c8bd72c461160e69a100c36561173fa4f1556b5443d08",
-    "size": 23931884,
-    "file": "ExamSetup-4.6.9.exe",
+    "version": "4.6.10",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.10/ExamSetup-4.6.10.exe",
+    "sha256": "8294c70273a1331af49c78f02398d74bf6a1775f05dad1b4cd62ab16965fa4a8",
+    "size": 23926147,
+    "file": "ExamSetup-4.6.10.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.9",
-    "versionCode": 4609,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.9/ExamAndroid-4.6.9.apk",
-    "sha256": "63cc4b5156ece0d2875ce401417bd7dcfc1169c5008aa4849f41ccb14cacaf75",
-    "size": 22775209,
-    "file": "ExamAndroid-4.6.9.apk",
+    "version": "4.6.10",
+    "versionCode": 4610,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.10/ExamAndroid-4.6.10.apk",
+    "sha256": "f146d7cd91f8998fdc67b301d905936b539af6e246e6e4f883aa269e38e59ad0",
+    "size": 22775341,
+    "file": "ExamAndroid-4.6.10.apk",
     "force": false
   }
 }
