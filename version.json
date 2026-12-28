@@ -1,28 +1,28 @@
 {
-  "version": "4.6.15",
-  "note": "· 导航栏「我的」上方新增「AI 助手」入口，独立聊天式页面：气泡对话、底部输入框回车即问即答，本地 Ollama / 云端 AI 自动回复\n· AI 助手内置「题目解析」模式：选择科目后列出题目，点击题目即可查看参考答案与 AI 讲解；本地模型状态与模型选择移至 AI 助手页内",
-  "published_at": "2026-12-28T11:39:08Z",
+  "version": "4.6.16",
+  "note": "· 数据库连接增加 30 秒等待超时，避免高并发读写时 SQLite 锁等待导致答题记录提交失败\n· 启动时自动留一份一致性备份，自动保留最近 7 份历史备份，数据备份更稳妥",
+  "published_at": "2026-12-28T11:55:15Z",
   "windows": {
-    "version": "4.6.15",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.15/ExamSetup-4.6.15.exe",
-    "sha256": "fc9198e827878fe6867dd2887f4b1809f22f9ce00ccdfa53a4a586fc400fb153",
-    "size": 23942215,
-    "file": "ExamSetup-4.6.15.exe",
+    "version": "4.6.16",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.16/ExamSetup-4.6.16.exe",
+    "sha256": "d2e71b593a2d8bb6ccf119c59cf1a4d0b4ede70eedd928fd77cd6f46f32f2255",
+    "size": 23943471,
+    "file": "ExamSetup-4.6.16.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.15.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.16.exe"
     ]
   },
   "android": {
-    "version": "4.6.15",
-    "versionCode": 4615,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.15/ExamAndroid-4.6.15.apk",
-    "sha256": "4c4bda1cb35d71e038934ba67db4a5db21b31696cc6238e9c20f07d7e147e7ac",
-    "size": 22758017,
-    "file": "ExamAndroid-4.6.15.apk",
+    "version": "4.6.16",
+    "versionCode": 4616,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.16/ExamAndroid-4.6.16.apk",
+    "sha256": "f3313072114fb138851e59357155046af3dac42f78c7f3ed7912e41945f7d627",
+    "size": 22757997,
+    "file": "ExamAndroid-4.6.16.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.15.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.16.apk"
     ]
   }
 }
