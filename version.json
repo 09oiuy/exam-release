@@ -1,22 +1,22 @@
 {
-  "version": "4.6.2",
-  "note": "· 储存空间新增「数据保存位置」：可直接打开数据文件夹、复制路径，管理员可把全部学习数据迁移到其他硬盘，重启后生效，旧目录保留不删除\n· 电脑端新增应用内更新：在「关于应用」里检查新版本，下载后自动静默安装并重启，安装包只存系统临时目录、安装完成自动删除\n· 进一步优化数据迁移安全性：数据库先落盘校验、备份与密钥一并复制，缓存和临时文件自动跳过\n· 新增预置科目「数据采集技术（Python 爬虫）」，爬虫/数据采集类单元可自动归类；修复手机端材料出卷科目联想浮层错位、与下拉框重叠的问题\n· 试卷中心、成绩记录、题库管理均支持按科目筛选：试卷与模考记录显示科目标签，成绩可联动查看该科目的单元掌握情况\n· 版本更新改为微信式交互：检查中显示加载提示，无更新弹出轻提示，发现新版本在「版本更新」行亮红点，点击即可确认下载安装\n· 更新地址改为安装包内置的官方固定源，电脑端与手机端均无需手动填写；网络异常时仅轻提示，不再要求用户填写服务器地址\n· 手机端备份、成绩、题库与导入模板统一保存到「文件管理→下载→刷题模考系统」文件夹，修复部分导出点击后找不到文件的问题\n· 完善《用户服务协议》与《隐私政策》，补充免费声明、用户内容、更新安装、可选联网功能、权限用途、备份删除与未成年人保护等条款；协议更新后需重新确认",
-  "published_at": "2026-12-28T04:32:14Z",
+  "version": "4.6.3",
+  "note": "· 复习材料自动出卷第 1 步即可直接设置单选、多选、判断、填空的出题数量，不用再进到下一步；多选题建议配置 AI 引擎，离线规则主要生成单选/判断/填空\n· 删除科目功能完善：删除前显示该科目题目数量，可选择「题目转为未分类」「整体迁移到其他科目」或「连同题目永久删除」，永久删除需勾选二次确认\n· 系统预置科目也允许删除并给出提示；科目列表标注「预置」标签，重命名、按单元归类等操作保持不变",
+  "published_at": "2026-12-28T05:03:54Z",
   "windows": {
-    "version": "4.6.2",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.2/ExamSetup-4.6.2.exe",
-    "sha256": "2e08af29befc1561ddfb86e2ecea70842b1bddfbd7f0b6f27cf2d4cf13e03cb1",
-    "size": 23909278,
-    "file": "ExamSetup-4.6.2.exe",
+    "version": "4.6.3",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.3/ExamSetup-4.6.3.exe",
+    "sha256": "81e03d1a8fcc7f7262afb901b2688baf0862fa5d3492f9ecf1095b5288c7a04a",
+    "size": 23910783,
+    "file": "ExamSetup-4.6.3.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.2",
-    "versionCode": 4602,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.2/ExamAndroid-4.6.2.apk",
-    "sha256": "a9d61246f9aba4d069ae54ec6f55c981963629ca6ad7f227a7a39e650dc33ba0",
-    "size": 22367040,
-    "file": "ExamAndroid-4.6.2.apk",
+    "version": "4.6.3",
+    "versionCode": 4603,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.3/ExamAndroid-4.6.3.apk",
+    "sha256": "93057d4c3ee042372165f5e1a8ad001229084b511196e6e37036f356abdde78b",
+    "size": 22152845,
+    "file": "ExamAndroid-4.6.3.apk",
     "force": false
   }
 }
