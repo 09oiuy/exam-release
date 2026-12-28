@@ -1,28 +1,28 @@
 {
-  "version": "4.6.20",
-  "note": "· 手机端 AI 助手页新增「去配置 AI / 模型设置」入口，未配置时一键进入云端 AI 配置，配好联网即可问答与解析\n· 修复手机端 AI 配置状态判断与密钥回填异常；AI 聊天页在手机上撑满屏幕，输入框贴底，消除下方大片空白",
-  "published_at": "2026-12-28T13:07:05Z",
+  "version": "4.6.21",
+  "note": "· 移除 AI 助手页重复的「模型设置」按钮，AI 模型配置统一从「我的 → AI 模型」进入，避免两处入口重复",
+  "published_at": "2026-12-28T13:19:20Z",
   "windows": {
-    "version": "4.6.20",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.20/ExamSetup-4.6.20.exe",
-    "sha256": "32871e252d62d217ce7ebecb8f793d5b0ab713e891a2607ea523ca60f0a93472",
-    "size": 23941110,
-    "file": "ExamSetup-4.6.20.exe",
+    "version": "4.6.21",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.21/ExamSetup-4.6.21.exe",
+    "sha256": "75828646de300b9fafa831dd73898124cbab8e97ddbb5ed8575ac71bd62cd16a",
+    "size": 23947328,
+    "file": "ExamSetup-4.6.21.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.20.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.21.exe"
     ]
   },
   "android": {
-    "version": "4.6.20",
-    "versionCode": 4620,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.20/ExamAndroid-4.6.20.apk",
-    "sha256": "2044685628e920ffde5e646e31006a619ca2fefc2602ea6598d8fe2941b3b989",
-    "size": 22758117,
-    "file": "ExamAndroid-4.6.20.apk",
+    "version": "4.6.21",
+    "versionCode": 4621,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.21/ExamAndroid-4.6.21.apk",
+    "sha256": "7292cc751bab98017000c246dca79e7b0988be243de1c65b67ed45d0f4ead6e2",
+    "size": 22758057,
+    "file": "ExamAndroid-4.6.21.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.20.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.21.apk"
     ]
   }
 }
