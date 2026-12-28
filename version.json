@@ -1,22 +1,22 @@
 {
-  "version": "4.6.3",
-  "note": "· 复习材料自动出卷第 1 步即可直接设置单选、多选、判断、填空的出题数量，不用再进到下一步；多选题建议配置 AI 引擎，离线规则主要生成单选/判断/填空\n· 删除科目功能完善：删除前显示该科目题目数量，可选择「题目转为未分类」「整体迁移到其他科目」或「连同题目永久删除」，永久删除需勾选二次确认\n· 系统预置科目也允许删除并给出提示；科目列表标注「预置」标签，重命名、按单元归类等操作保持不变",
-  "published_at": "2026-12-28T05:03:54Z",
+  "version": "4.6.4",
+  "note": "· 修复「复习材料本身是一套试卷」的识别：兼容“A 选项内容”这类字母后只有空格的排版，自动识别并清理选项后的 ✅/√ 标记，没有单独答案行也能判定正确选项\n· 题干中出现“解析响应”等词语时不再被误判为答案解析而切断题目；带空括号的单选题不再被误判成填空题；题号跳号（如 1、2、3 后直接 12、13）也不会漏题\n· 完善问答/简答题：整卷识别保留参考答案的分点与换行，材料出题可设置问答/简答数量（需 AI 引擎），预览页改为多行答案框，作答后对照参考答案自评\n· 个别选择题选项未能完整识别时，自动降级为主观自评题保留，不再因选项不足而在保存试卷时丢题",
+  "published_at": "2026-12-28T05:34:47Z",
   "windows": {
-    "version": "4.6.3",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.3/ExamSetup-4.6.3.exe",
-    "sha256": "81e03d1a8fcc7f7262afb901b2688baf0862fa5d3492f9ecf1095b5288c7a04a",
-    "size": 23910783,
-    "file": "ExamSetup-4.6.3.exe",
+    "version": "4.6.4",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.4/ExamSetup-4.6.4.exe",
+    "sha256": "732ed0185d7ed470472f3568aab13ee67b6dc4bb8576d5a575af771608d61dd4",
+    "size": 23912306,
+    "file": "ExamSetup-4.6.4.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.3",
-    "versionCode": 4603,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.3/ExamAndroid-4.6.3.apk",
-    "sha256": "93057d4c3ee042372165f5e1a8ad001229084b511196e6e37036f356abdde78b",
+    "version": "4.6.4",
+    "versionCode": 4604,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.4/ExamAndroid-4.6.4.apk",
+    "sha256": "fd53d0170c9b55bad8e00f86a38955d2e8734986d0a90db739cf0dcf922ffdc0",
     "size": 22152845,
-    "file": "ExamAndroid-4.6.3.apk",
+    "file": "ExamAndroid-4.6.4.apk",
     "force": false
   }
 }
