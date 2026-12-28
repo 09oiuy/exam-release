@@ -1,22 +1,22 @@
 {
-  "version": "4.6.5",
-  "note": "· 新增「数据采集技术（Python 爬虫）」选择题 20 道，覆盖 BeautifulSoup、XPath、Selenium、lxml、urllib、多线程、MySQL、正则与反爬等知识点\n· 同步更新内置题库与安卓预置数据库，新装或覆盖安装后即可在练习与模考中使用本组爬虫题",
-  "published_at": "2026-12-28T07:41:02Z",
+  "version": "4.6.6",
+  "note": "· 练习页改为全真试卷模式：选好科目/单元/题型后进入整卷作答，一次性展示全部题目，顶部倒计时、答题卡可点击跳题，答完统一交卷评分，过程中不提前显示对错\n· 交卷后按试卷规则统一判分并汇总答对、部分得分与正确率，答题记录同步计入练习与错题本",
+  "published_at": "2026-12-28T08:03:21Z",
   "windows": {
-    "version": "4.6.5",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.5/ExamSetup-4.6.5.exe",
-    "sha256": "6870a02059166277799f98d00958479eef5ced0baa992cf361a7e61a49d1657a",
-    "size": 23914742,
-    "file": "ExamSetup-4.6.5.exe",
+    "version": "4.6.6",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.6/ExamSetup-4.6.6.exe",
+    "sha256": "22997d0dfe7e727c19de67be5078797fbd02d461ed3bf612da7e804527db7cfe",
+    "size": 20549373,
+    "file": "ExamSetup-4.6.6.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.5",
-    "versionCode": 4605,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.5/ExamAndroid-4.6.5.apk",
-    "sha256": "c75294bc3a4fbe58f1d6b38742984967ba1e734a070517cf1bd72cba199ecf30",
-    "size": 22849854,
-    "file": "ExamAndroid-4.6.5.apk",
+    "version": "4.6.6",
+    "versionCode": 4606,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.6/ExamAndroid-4.6.6.apk",
+    "sha256": "92e7b105155b5976fa6df0f04de04d270c88f7d97fde4c35035de4d625a22c61",
+    "size": 22849850,
+    "file": "ExamAndroid-4.6.6.apk",
     "force": false
   }
 }
