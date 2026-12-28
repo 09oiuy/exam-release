@@ -1,28 +1,28 @@
 {
-  "version": "4.6.14",
-  "note": "· 错题与练习回顾统一展示正确答案 + 解析；缺解析的客观题由本地 Ollama / 云端 AI 自动生成讲解并缓存，未配置 AI 时给出离线兜底说明，不再出现空白解析区\n· 预置题库补齐客观题解析（含数据采集技术 Python 爬虫选择题），手机端预置库与兜底数据同步更新",
-  "published_at": "2026-12-28T11:24:54Z",
+  "version": "4.6.15",
+  "note": "· 导航栏「我的」上方新增「AI 助手」入口，独立聊天式页面：气泡对话、底部输入框回车即问即答，本地 Ollama / 云端 AI 自动回复\n· AI 助手内置「题目解析」模式：选择科目后列出题目，点击题目即可查看参考答案与 AI 讲解；本地模型状态与模型选择移至 AI 助手页内",
+  "published_at": "2026-12-28T11:39:08Z",
   "windows": {
-    "version": "4.6.14",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.14/ExamSetup-4.6.14.exe",
-    "sha256": "90384b79a817545de77391a2ab79f979d76c37fc0b7d55fc9c43d8df47722786",
-    "size": 23937696,
-    "file": "ExamSetup-4.6.14.exe",
+    "version": "4.6.15",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.15/ExamSetup-4.6.15.exe",
+    "sha256": "fc9198e827878fe6867dd2887f4b1809f22f9ce00ccdfa53a4a586fc400fb153",
+    "size": 23942215,
+    "file": "ExamSetup-4.6.15.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.14.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.15.exe"
     ]
   },
   "android": {
-    "version": "4.6.14",
-    "versionCode": 4614,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.14/ExamAndroid-4.6.14.apk",
-    "sha256": "bfa550b9b8264843acc75b89eaa2e4bb4f6505924b7d3ea8643aa2520105b663",
-    "size": 22757973,
-    "file": "ExamAndroid-4.6.14.apk",
+    "version": "4.6.15",
+    "versionCode": 4615,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.15/ExamAndroid-4.6.15.apk",
+    "sha256": "4c4bda1cb35d71e038934ba67db4a5db21b31696cc6238e9c20f07d7e147e7ac",
+    "size": 22758017,
+    "file": "ExamAndroid-4.6.15.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.14.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.15.apk"
     ]
   }
 }
