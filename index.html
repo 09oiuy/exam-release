@@ -112,14 +112,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <section class="hero" style="padding-top:56px">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">v4.6.17 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
+      <span class="badge">v4.6.18 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
       <h1>把复习资料变成试卷，<br>刷题模考一套就够</h1>
       <p class="lead">支持 Word / PDF / TXT / Markdown 复习材料自动识别出卷，覆盖单选、多选、判断、填空、问答；题库按科目管理，固定卷、随机卷、计时模考、错题本、成绩分析全流程覆盖。数据保存在本机，无需注册即可使用。</p>
       <div class="cta-row">
         <a class="btn btn-primary" id="btn-win" href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">⬇ 下载 Windows 电脑版</a>
         <a class="btn btn-green" id="btn-apk" href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">⬇ 下载安卓 APK 版</a>
       </div>
-      <p class="meta">当前最新版本：<b id="latest-ver">v4.6.17</b>　·　电脑安装包约 22.8 MB　·　安卓 APK 约 21.7 MB　·　作者：王小军</p>
+      <p class="meta">当前最新版本：<b id="latest-ver">v4.6.18</b>　·　电脑安装包约 22.8 MB　·　安卓 APK 约 21.7 MB　·　作者：王小军</p>
       <p class="meta" style="margin-top:6px">若按钮未自动匹配文件，可进入 <a href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">最新发布页</a> 手动选择安装包。</p>
     </div>
     <div class="hero-card" id="download">
@@ -167,7 +167,13 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     <p class="sec-sub">持续迭代中，以下为近期版本</p>
     <div class="versions">
       <div class="ver">
-        <div class="ver-head"><span class="ver-num">v4.6.17</span><span class="ver-date">2026-12-28</span><span class="pill">最新</span></div>
+        <div class="ver-head"><span class="ver-num">v4.6.18</span><span class="ver-date">2026-12-28</span><span class="pill">最新</span></div>
+        <ul>
+          <li>AI 助手聊天窗口在宽屏桌面端撑满整个内容区，对话与题目列表自适应占满中间空间。</li>
+        </ul>
+      </div>
+      <div class="ver">
+        <div class="ver-head"><span class="ver-num">v4.6.17</span><span class="ver-date">2026-12-28</span></div>
         <ul>
           <li>本地模型设置移至「我的 → 本地 AI 模型」，AI 助手页只保留对话与题目解析，界面更简洁。</li>
           <li>题目解析按考点、答案依据、易错点分点讲解，去除多余 Markdown 标记，讲解更完整。</li>
@@ -268,7 +274,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <script>
 (function(){
   var FALLBACK = 'https://github.com/09oiuy/exam-release/releases/latest';
-  var VER = '4.6.17';
+  var VER = '4.6.18';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
   fetch('https://api.github.com/repos/09oiuy/exam-release/releases/latest', {headers:{'Accept':'application/vnd.github+json'}})
     .then(function(r){ if(!r.ok) throw new Error('api'); return r.json(); })
