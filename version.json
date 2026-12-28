@@ -1,28 +1,28 @@
 {
-  "version": "4.6.12",
-  "note": "· 修复电脑端检查更新后安装包下载连接超时（10060）导致更新失败的问题：新增 GitHub Pages 备用下载镜像，主源不通时自动切换到镜像下载\n· 下载超时与重试策略优化，安装包校验保留原有 SHA256 完整性检查",
-  "published_at": "2026-12-28T10:51:28Z",
+  "version": "4.6.13",
+  "note": "· 「我的」页面新增本地 AI 模型常驻入口：可直接查看本机 Ollama 在线状态、选择本地模型并保存，无需进入材料出卷流程",
+  "published_at": "2026-12-28T11:04:37Z",
   "windows": {
-    "version": "4.6.12",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.12/ExamSetup-4.6.12.exe",
-    "sha256": "94267dea4bc4133b5c7d42fdd113d89e70ca709bbd018fc899780de65b30914f",
-    "size": 23929040,
-    "file": "ExamSetup-4.6.12.exe",
+    "version": "4.6.13",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.13/ExamSetup-4.6.13.exe",
+    "sha256": "109e95c6846369f8630171a8b5e024c536715ba674dde0720acdb40050c6900f",
+    "size": 23928939,
+    "file": "ExamSetup-4.6.13.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.12.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.13.exe"
     ]
   },
   "android": {
-    "version": "4.6.12",
-    "versionCode": 4612,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.12/ExamAndroid-4.6.12.apk",
-    "sha256": "b7bf0df80db64407ac59ee4bda1c733fa52e94b3b30117c46b3a8a26ed9085ad",
-    "size": 22775277,
-    "file": "ExamAndroid-4.6.12.apk",
+    "version": "4.6.13",
+    "versionCode": 4613,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.13/ExamAndroid-4.6.13.apk",
+    "sha256": "4c0470d729008c6094c43e979fd13b70ae003c9f04a2400c298e82edf51a5e37",
+    "size": 22775161,
+    "file": "ExamAndroid-4.6.13.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.12.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.13.apk"
     ]
   }
 }
