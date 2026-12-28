@@ -1,22 +1,22 @@
 {
-  "version": "4.6.6",
-  "note": "· 练习页改为全真试卷模式：选好科目/单元/题型后进入整卷作答，一次性展示全部题目，顶部倒计时、答题卡可点击跳题，答完统一交卷评分，过程中不提前显示对错\n· 交卷后按试卷规则统一判分并汇总答对、部分得分与正确率，答题记录同步计入练习与错题本",
-  "published_at": "2026-12-28T08:03:21Z",
+  "version": "4.6.7",
+  "note": "· 关于应用页新增官方网站 / 更新地址入口，点击即可打开发布页 https://09oiuy.github.io/exam-release/",
+  "published_at": "2026-12-28T08:10:15Z",
   "windows": {
-    "version": "4.6.6",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.6/ExamSetup-4.6.6.exe",
-    "sha256": "22997d0dfe7e727c19de67be5078797fbd02d461ed3bf612da7e804527db7cfe",
-    "size": 20549373,
-    "file": "ExamSetup-4.6.6.exe",
+    "version": "4.6.7",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.7/ExamSetup-4.6.7.exe",
+    "sha256": "a35c67f2579d827f0b16c104279df400693b34c5c3a248fbf1688f62f868ecdc",
+    "size": 20555429,
+    "file": "ExamSetup-4.6.7.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.6",
-    "versionCode": 4606,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.6/ExamAndroid-4.6.6.apk",
-    "sha256": "92e7b105155b5976fa6df0f04de04d270c88f7d97fde4c35035de4d625a22c61",
-    "size": 22849850,
-    "file": "ExamAndroid-4.6.6.apk",
+    "version": "4.6.7",
+    "versionCode": 4607,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.7/ExamAndroid-4.6.7.apk",
+    "sha256": "dfdb030ec84d40653df79d46b1cb69fca4356894314891cd27174c393335b72d",
+    "size": 22849854,
+    "file": "ExamAndroid-4.6.7.apk",
     "force": false
   }
 }
