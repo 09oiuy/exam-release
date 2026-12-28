@@ -1,28 +1,28 @@
 {
-  "version": "4.6.18",
-  "note": "· AI 助手聊天窗口在宽屏桌面端撑满整个内容区，对话与题目列表自适应占满中间空间，不再只占一半",
-  "published_at": "2026-12-28T12:16:42Z",
+  "version": "4.6.19",
+  "note": "· 手机端 AI 模型配置并入「我的 → AI 模型」，可在弹窗内配置云端 AI 接口，手机联网即可使用 AI 问答与解析\n· 安卓端顶部状态栏透明沉浸式适配，修复打孔/刘海区域顶部黑边，导航栏不再被遮挡",
+  "published_at": "2026-12-28T12:30:54Z",
   "windows": {
-    "version": "4.6.18",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.18/ExamSetup-4.6.18.exe",
-    "sha256": "2ed798e0800e81ba80590bb3a95c71d3f908ee4b0dbfad77e24545eb429c9bda",
-    "size": 23938215,
-    "file": "ExamSetup-4.6.18.exe",
+    "version": "4.6.19",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.19/ExamSetup-4.6.19.exe",
+    "sha256": "b7ff5346d0c86fbc2bc93783ea9a05a0a7c185d5ebf5ab136a1b2c57cad2d640",
+    "size": 23944972,
+    "file": "ExamSetup-4.6.19.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.18.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.19.exe"
     ]
   },
   "android": {
-    "version": "4.6.18",
-    "versionCode": 4618,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.18/ExamAndroid-4.6.18.apk",
-    "sha256": "f04c0050dbfea8b2212f6089716f3e6d43e333dc2d27aeb6863dfefbafab6f5c",
-    "size": 22757981,
-    "file": "ExamAndroid-4.6.18.apk",
+    "version": "4.6.19",
+    "versionCode": 4619,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.19/ExamAndroid-4.6.19.apk",
+    "sha256": "e8bcad2db7e3f9c37a4c70d8189b8bbc58613ee78c12c8e7bc3461b33e22e35a",
+    "size": 22757973,
+    "file": "ExamAndroid-4.6.19.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.18.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.19.apk"
     ]
   }
 }
