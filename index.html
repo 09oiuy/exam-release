@@ -246,10 +246,11 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     .then(function(r){ if(!r.ok) throw new Error('api'); return r.json(); })
     .then(function(rel){
       if(rel.tag_name){ VER = rel.tag_name.replace(/^v/,''); var v=document.getElementById('latest-ver'); if(v){ v.textContent='v'+VER; } }
+      var MIRROR='https://09oiuy.github.io/exam-release/download/';
       (rel.assets||[]).forEach(function(a){
         var n=(a.name||'').toLowerCase();
-        if(n.endsWith('.exe')){ setHref('btn-win',a.browser_download_url); setHref('card-win',a.browser_download_url); }
-        if(n.endsWith('.apk')){ setHref('btn-apk',a.browser_download_url); setHref('card-apk',a.browser_download_url); }
+        if(n.endsWith('.exe')){ var m=MIRROR+a.name; setHref('btn-win',m); setHref('card-win',m); }
+        if(n.endsWith('.apk')){ var m=MIRROR+a.name; setHref('btn-apk',m); setHref('card-apk',m); }
       });
     })
     .catch(function(){ /* 保留发布页兜底链接 */ });
