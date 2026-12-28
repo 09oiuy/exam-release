@@ -1,28 +1,28 @@
 {
-  "version": "4.6.16",
-  "note": "· 数据库连接增加 30 秒等待超时，避免高并发读写时 SQLite 锁等待导致答题记录提交失败\n· 启动时自动留一份一致性备份，自动保留最近 7 份历史备份，数据备份更稳妥",
-  "published_at": "2026-12-28T11:59:59Z",
+  "version": "4.6.17",
+  "note": "· 本地模型设置从 AI 助手页移至「我的 → 本地 AI 模型」，AI 助手页只保留对话与题目解析，界面更简洁\n· 题目解析讲解更完整：按考点、答案依据、易错点分点说明，去除多余 Markdown 标记；AI 助手内讲解可重新生成更详细的解析",
+  "published_at": "2026-12-28T12:07:35Z",
   "windows": {
-    "version": "4.6.16",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.16/ExamSetup-4.6.16.exe",
-    "sha256": "d2e71b593a2d8bb6ccf119c59cf1a4d0b4ede70eedd928fd77cd6f46f32f2255",
-    "size": 23943471,
-    "file": "ExamSetup-4.6.16.exe",
+    "version": "4.6.17",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.17/ExamSetup-4.6.17.exe",
+    "sha256": "0b36623d4d33145ca072f1706d4f1c5a35e14be160089d67049abdfb0a4f1a06",
+    "size": 23944526,
+    "file": "ExamSetup-4.6.17.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.16.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.17.exe"
     ]
   },
   "android": {
-    "version": "4.6.16",
-    "versionCode": 4616,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.16/ExamAndroid-4.6.16.apk",
-    "sha256": "1a6395c82b89471c3844282d5c85c23f6fab5cb414c6afbdd04cbce42c61456f",
-    "size": 22757997,
-    "file": "ExamAndroid-4.6.16.apk",
+    "version": "4.6.17",
+    "versionCode": 4617,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.17/ExamAndroid-4.6.17.apk",
+    "sha256": "28e172fbf2ae398d0dc8c8427a5c88defa136bce35c529d718f2380d036482ee",
+    "size": 22758169,
+    "file": "ExamAndroid-4.6.17.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.16.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.17.apk"
     ]
   }
 }
