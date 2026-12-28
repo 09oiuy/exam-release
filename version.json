@@ -1,12 +1,12 @@
 {
   "version": "4.6.19",
   "note": "· 手机端 AI 模型配置并入「我的 → AI 模型」，可在弹窗内配置云端 AI 接口，手机联网即可使用 AI 问答与解析\n· 安卓端顶部状态栏透明沉浸式适配，修复打孔/刘海区域顶部黑边，导航栏不再被遮挡",
-  "published_at": "2026-12-28T12:30:54Z",
+  "published_at": "2026-12-28T12:36:24Z",
   "windows": {
     "version": "4.6.19",
     "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.19/ExamSetup-4.6.19.exe",
-    "sha256": "b7ff5346d0c86fbc2bc93783ea9a05a0a7c185d5ebf5ab136a1b2c57cad2d640",
-    "size": 23944972,
+    "sha256": "8779de0fce3616f3c6460ff018c7d4104c6edefc60965568bf8165cdbe6d2b36",
+    "size": 23944813,
     "file": "ExamSetup-4.6.19.exe",
     "force": false,
     "mirrors": [
@@ -17,8 +17,8 @@
     "version": "4.6.19",
     "versionCode": 4619,
     "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.19/ExamAndroid-4.6.19.apk",
-    "sha256": "e8bcad2db7e3f9c37a4c70d8189b8bbc58613ee78c12c8e7bc3461b33e22e35a",
-    "size": 22757973,
+    "sha256": "796f334b3370d8a29b5f4683ee0490d0c61071f46931d0d5e124c19662bb826c",
+    "size": 22758081,
     "file": "ExamAndroid-4.6.19.apk",
     "force": false,
     "mirrors": [
