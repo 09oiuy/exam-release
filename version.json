@@ -1,22 +1,22 @@
 {
-  "version": "4.6.10",
-  "note": "· 清理重复入口：个人中心「系统管理」里的「题库管理」与顶部导航重复，已移除，仅保留导航与首页快捷入口\n· 复查并归并其他重复的功能跳转，避免同一页面出现两个以上入口",
-  "published_at": "2026-12-28T10:01:20Z",
+  "version": "4.6.11",
+  "note": "· 修复旧版本误把选择题归为填空、选项并入题干的问题；升级后自动按内置题库回正题型、选项与答案\n· 优化题库管理列表单元/科目/题干列长文本省略，避免手机端文字重叠\n· 练习回顾为缺解析的客观题补充离线说明，交卷后不再出现空白解析区",
+  "published_at": "2026-12-28T10:34:56Z",
   "windows": {
-    "version": "4.6.10",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.10/ExamSetup-4.6.10.exe",
-    "sha256": "8294c70273a1331af49c78f02398d74bf6a1775f05dad1b4cd62ab16965fa4a8",
-    "size": 23926147,
-    "file": "ExamSetup-4.6.10.exe",
+    "version": "4.6.11",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.11/ExamSetup-4.6.11.exe",
+    "sha256": "60fb18d4f5af21cdf9a8da7e88c41af1b34b8e6606480458cfb6664dc46e0f80",
+    "size": 23925354,
+    "file": "ExamSetup-4.6.11.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.10",
-    "versionCode": 4610,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.10/ExamAndroid-4.6.10.apk",
-    "sha256": "f146d7cd91f8998fdc67b301d905936b539af6e246e6e4f883aa269e38e59ad0",
-    "size": 22775341,
-    "file": "ExamAndroid-4.6.10.apk",
+    "version": "4.6.11",
+    "versionCode": 4611,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.11/ExamAndroid-4.6.11.apk",
+    "sha256": "b8116d33ecca6ad2d475b4d5797f80da4dbd0f2d62d1cc982b3670ad98e5da7d",
+    "size": 22775273,
+    "file": "ExamAndroid-4.6.11.apk",
     "force": false
   }
 }
