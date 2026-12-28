@@ -1,12 +1,12 @@
 {
   "version": "4.6.7",
-  "note": "· 关于应用页新增官方网站 / 更新地址入口，点击即可打开发布页 https://09oiuy.github.io/exam-release/",
-  "published_at": "2026-12-28T08:10:15Z",
+  "note": "· 关于应用页新增官方网站 / 更新地址入口，点击即可打开发布页 https://09oiuy.github.io/exam-release/\n· 修复桌面端 WebView 启动缺少 proxy_tools 依赖导致窗口打不开的问题，补全打包依赖\n· 内置题库补充数据采集技术（Python 爬虫）选择题，安卓离线包同步更新",
+  "published_at": "2026-12-28T08:36:11Z",
   "windows": {
     "version": "4.6.7",
     "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.7/ExamSetup-4.6.7.exe",
-    "sha256": "a35c67f2579d827f0b16c104279df400693b34c5c3a248fbf1688f62f868ecdc",
-    "size": 20555429,
+    "sha256": "f70d7a637992db75e3a38b59406086c8845130b09c2b1bcd0b92954f20c00de0",
+    "size": 23915512,
     "file": "ExamSetup-4.6.7.exe",
     "force": false
   },
@@ -14,8 +14,8 @@
     "version": "4.6.7",
     "versionCode": 4607,
     "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.7/ExamAndroid-4.6.7.apk",
-    "sha256": "dfdb030ec84d40653df79d46b1cb69fca4356894314891cd27174c393335b72d",
-    "size": 22849854,
+    "sha256": "0d8bc77ab51e8f1c619a3af9fe3e9c697560b55bae7e730b96c04f4258b32959",
+    "size": 23118725,
     "file": "ExamAndroid-4.6.7.apk",
     "force": false
   }
