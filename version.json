@@ -1,28 +1,28 @@
 {
-  "version": "4.6.13",
-  "note": "· 「我的」页面新增本地 AI 模型常驻入口：可直接查看本机 Ollama 在线状态、选择本地模型并保存，无需进入材料出卷流程",
-  "published_at": "2026-12-28T11:04:37Z",
+  "version": "4.6.14",
+  "note": "· 错题与练习回顾统一展示正确答案 + 解析；缺解析的客观题由本地 Ollama / 云端 AI 自动生成讲解并缓存，未配置 AI 时给出离线兜底说明，不再出现空白解析区\n· 预置题库补齐客观题解析（含数据采集技术 Python 爬虫选择题），手机端预置库与兜底数据同步更新",
+  "published_at": "2026-12-28T11:24:54Z",
   "windows": {
-    "version": "4.6.13",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.13/ExamSetup-4.6.13.exe",
-    "sha256": "109e95c6846369f8630171a8b5e024c536715ba674dde0720acdb40050c6900f",
-    "size": 23928939,
-    "file": "ExamSetup-4.6.13.exe",
+    "version": "4.6.14",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.14/ExamSetup-4.6.14.exe",
+    "sha256": "90384b79a817545de77391a2ab79f979d76c37fc0b7d55fc9c43d8df47722786",
+    "size": 23937696,
+    "file": "ExamSetup-4.6.14.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.13.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.14.exe"
     ]
   },
   "android": {
-    "version": "4.6.13",
-    "versionCode": 4613,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.13/ExamAndroid-4.6.13.apk",
-    "sha256": "4c0470d729008c6094c43e979fd13b70ae003c9f04a2400c298e82edf51a5e37",
-    "size": 22775161,
-    "file": "ExamAndroid-4.6.13.apk",
+    "version": "4.6.14",
+    "versionCode": 4614,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.14/ExamAndroid-4.6.14.apk",
+    "sha256": "bfa550b9b8264843acc75b89eaa2e4bb4f6505924b7d3ea8643aa2520105b663",
+    "size": 22757973,
+    "file": "ExamAndroid-4.6.14.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.13.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.14.apk"
     ]
   }
 }
