@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://09oiuy.github.io/exam-release/sitemap.xml
