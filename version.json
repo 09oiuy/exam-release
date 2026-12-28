@@ -1,7 +1,7 @@
 {
   "version": "4.6.16",
   "note": "· 数据库连接增加 30 秒等待超时，避免高并发读写时 SQLite 锁等待导致答题记录提交失败\n· 启动时自动留一份一致性备份，自动保留最近 7 份历史备份，数据备份更稳妥",
-  "published_at": "2026-12-28T11:55:15Z",
+  "published_at": "2026-12-28T11:59:59Z",
   "windows": {
     "version": "4.6.16",
     "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.16/ExamSetup-4.6.16.exe",
@@ -17,7 +17,7 @@
     "version": "4.6.16",
     "versionCode": 4616,
     "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.16/ExamAndroid-4.6.16.apk",
-    "sha256": "f3313072114fb138851e59357155046af3dac42f78c7f3ed7912e41945f7d627",
+    "sha256": "1a6395c82b89471c3844282d5c85c23f6fab5cb414c6afbdd04cbce42c61456f",
     "size": 22757997,
     "file": "ExamAndroid-4.6.16.apk",
     "force": false,
