@@ -1,22 +1,28 @@
 {
-  "version": "4.6.11",
-  "note": "· 修复旧版本误把选择题归为填空、选项并入题干的问题；升级后自动按内置题库回正题型、选项与答案\n· 优化题库管理列表单元/科目/题干列长文本省略，避免手机端文字重叠\n· 练习回顾为缺解析的客观题补充离线说明，交卷后不再出现空白解析区",
-  "published_at": "2026-12-28T10:34:56Z",
+  "version": "4.6.12",
+  "note": "· 修复电脑端检查更新后安装包下载连接超时（10060）导致更新失败的问题：新增 GitHub Pages 备用下载镜像，主源不通时自动切换到镜像下载\n· 下载超时与重试策略优化，安装包校验保留原有 SHA256 完整性检查",
+  "published_at": "2026-12-28T10:51:28Z",
   "windows": {
-    "version": "4.6.11",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.11/ExamSetup-4.6.11.exe",
-    "sha256": "60fb18d4f5af21cdf9a8da7e88c41af1b34b8e6606480458cfb6664dc46e0f80",
-    "size": 23925354,
-    "file": "ExamSetup-4.6.11.exe",
-    "force": false
+    "version": "4.6.12",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.12/ExamSetup-4.6.12.exe",
+    "sha256": "94267dea4bc4133b5c7d42fdd113d89e70ca709bbd018fc899780de65b30914f",
+    "size": 23929040,
+    "file": "ExamSetup-4.6.12.exe",
+    "force": false,
+    "mirrors": [
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.12.exe"
+    ]
   },
   "android": {
-    "version": "4.6.11",
-    "versionCode": 4611,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.11/ExamAndroid-4.6.11.apk",
-    "sha256": "b8116d33ecca6ad2d475b4d5797f80da4dbd0f2d62d1cc982b3670ad98e5da7d",
-    "size": 22775273,
-    "file": "ExamAndroid-4.6.11.apk",
-    "force": false
+    "version": "4.6.12",
+    "versionCode": 4612,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.12/ExamAndroid-4.6.12.apk",
+    "sha256": "b7bf0df80db64407ac59ee4bda1c733fa52e94b3b30117c46b3a8a26ed9085ad",
+    "size": 22775277,
+    "file": "ExamAndroid-4.6.12.apk",
+    "force": false,
+    "mirrors": [
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.12.apk"
+    ]
   }
 }
