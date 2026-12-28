@@ -1,22 +1,22 @@
 {
-  "version": "4.6.4",
-  "note": "· 修复「复习材料本身是一套试卷」的识别：兼容“A 选项内容”这类字母后只有空格的排版，自动识别并清理选项后的 ✅/√ 标记，没有单独答案行也能判定正确选项\n· 题干中出现“解析响应”等词语时不再被误判为答案解析而切断题目；带空括号的单选题不再被误判成填空题；题号跳号（如 1、2、3 后直接 12、13）也不会漏题\n· 完善问答/简答题：整卷识别保留参考答案的分点与换行，材料出题可设置问答/简答数量（需 AI 引擎），预览页改为多行答案框，作答后对照参考答案自评\n· 个别选择题选项未能完整识别时，自动降级为主观自评题保留，不再因选项不足而在保存试卷时丢题",
-  "published_at": "2026-12-28T05:34:47Z",
+  "version": "4.6.5",
+  "note": "· 新增「数据采集技术（Python 爬虫）」选择题 20 道，覆盖 BeautifulSoup、XPath、Selenium、lxml、urllib、多线程、MySQL、正则与反爬等知识点\n· 同步更新内置题库与安卓预置数据库，新装或覆盖安装后即可在练习与模考中使用本组爬虫题",
+  "published_at": "2026-12-28T07:41:02Z",
   "windows": {
-    "version": "4.6.4",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.4/ExamSetup-4.6.4.exe",
-    "sha256": "732ed0185d7ed470472f3568aab13ee67b6dc4bb8576d5a575af771608d61dd4",
-    "size": 23912306,
-    "file": "ExamSetup-4.6.4.exe",
+    "version": "4.6.5",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.5/ExamSetup-4.6.5.exe",
+    "sha256": "6870a02059166277799f98d00958479eef5ced0baa992cf361a7e61a49d1657a",
+    "size": 23914742,
+    "file": "ExamSetup-4.6.5.exe",
     "force": false
   },
   "android": {
-    "version": "4.6.4",
-    "versionCode": 4604,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.4/ExamAndroid-4.6.4.apk",
-    "sha256": "fd53d0170c9b55bad8e00f86a38955d2e8734986d0a90db739cf0dcf922ffdc0",
-    "size": 22152845,
-    "file": "ExamAndroid-4.6.4.apk",
+    "version": "4.6.5",
+    "versionCode": 4605,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.5/ExamAndroid-4.6.5.apk",
+    "sha256": "c75294bc3a4fbe58f1d6b38742984967ba1e734a070517cf1bd72cba199ecf30",
+    "size": 22849854,
+    "file": "ExamAndroid-4.6.5.apk",
     "force": false
   }
 }
