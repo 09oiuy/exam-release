@@ -112,14 +112,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <section class="hero" style="padding-top:56px">
   <div class="wrap hero-grid">
     <div>
-      <span class="badge">v4.6.15 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
+      <span class="badge">v4.6.16 已发布 · 电脑 + 安卓双端 · <span class="tag-free">完全免费</span></span>
       <h1>把复习资料变成试卷，<br>刷题模考一套就够</h1>
       <p class="lead">支持 Word / PDF / TXT / Markdown 复习材料自动识别出卷，覆盖单选、多选、判断、填空、问答；题库按科目管理，固定卷、随机卷、计时模考、错题本、成绩分析全流程覆盖。数据保存在本机，无需注册即可使用。</p>
       <div class="cta-row">
         <a class="btn btn-primary" id="btn-win" href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">⬇ 下载 Windows 电脑版</a>
         <a class="btn btn-green" id="btn-apk" href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">⬇ 下载安卓 APK 版</a>
       </div>
-      <p class="meta">当前最新版本：<b id="latest-ver">v4.6.15</b>　·　电脑安装包约 22.8 MB　·　安卓 APK 约 21.1 MB　·　作者：王小军</p>
+      <p class="meta">当前最新版本：<b id="latest-ver">v4.6.16</b>　·　电脑安装包约 22.8 MB　·　安卓 APK 约 21.7 MB　·　作者：王小军</p>
       <p class="meta" style="margin-top:6px">若按钮未自动匹配文件，可进入 <a href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">最新发布页</a> 手动选择安装包。</p>
     </div>
     <div class="hero-card" id="download">
@@ -167,7 +167,14 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
     <p class="sec-sub">持续迭代中，以下为近期版本</p>
     <div class="versions">
       <div class="ver">
-        <div class="ver-head"><span class="ver-num">v4.6.15</span><span class="ver-date">2026-12-28</span><span class="pill">最新</span></div>
+        <div class="ver-head"><span class="ver-num">v4.6.16</span><span class="ver-date">2026-12-28</span><span class="pill">最新</span></div>
+        <ul>
+          <li>数据库连接增加 30 秒等待超时，避免高并发读写时 SQLite 锁等待导致答题记录提交失败。</li>
+          <li>启动时自动留一份一致性备份，自动保留最近 7 份历史备份，数据备份更稳妥。</li>
+        </ul>
+      </div>
+      <div class="ver">
+        <div class="ver-head"><span class="ver-num">v4.6.15</span><span class="ver-date">2026-12-28</span></div>
         <ul>
           <li>导航栏「我的」上方新增「AI 助手」入口，聊天式页面支持气泡对话、回车即问即答，本地 Ollama / 云端 AI 自动回复。</li>
           <li>AI 助手内置题目解析模式：选择科目后列出题目，点击即可查看参考答案与 AI 讲解。</li>
@@ -254,7 +261,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
 <script>
 (function(){
   var FALLBACK = 'https://github.com/09oiuy/exam-release/releases/latest';
-  var VER = '4.6.15';
+  var VER = '4.6.16';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
   fetch('https://api.github.com/repos/09oiuy/exam-release/releases/latest', {headers:{'Accept':'application/vnd.github+json'}})
     .then(function(r){ if(!r.ok) throw new Error('api'); return r.json(); })
