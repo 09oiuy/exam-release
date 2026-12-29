@@ -1,28 +1,28 @@
 {
-  "version": "4.6.24",
-  "note": "· 优化手机端练习结果回顾列表：题目与题号、题型分行显示，题干两行展示并加大间距，缓解拥挤与文字截断",
-  "published_at": "2026-12-29T07:39:10Z",
+  "version": "4.6.25",
+  "note": "· 优化手机端界面：顶部导航适配状态栏安全区，AI 助手聊天卡片撑满屏幕到底部，消息区占满中间，消除下方大片留白",
+  "published_at": "2026-12-29T08:09:22Z",
   "windows": {
-    "version": "4.6.24",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.24/ExamSetup-4.6.24.exe",
-    "sha256": "9196e9e94dde1ae755a455ffb31c655915721e9d10f2d29064100953180448c1",
-    "size": 23945935,
-    "file": "ExamSetup-4.6.24.exe",
+    "version": "4.6.25",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.25/ExamSetup-4.6.25.exe",
+    "sha256": "bc8e6cbd86d6f9edc70b927918a22150fb205534f4a0661634b9d0ac71ac2bfd",
+    "size": 23943121,
+    "file": "ExamSetup-4.6.25.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.24.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.25.exe"
     ]
   },
   "android": {
-    "version": "4.6.24",
-    "versionCode": 4624,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.24/ExamAndroid-4.6.24.apk",
-    "sha256": "4c17abe35a1195175eabcbbddec2d7d47bf6563c66d7980f39160732804ab350",
-    "size": 30423007,
-    "file": "ExamAndroid-4.6.24.apk",
+    "version": "4.6.25",
+    "versionCode": 4625,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.25/ExamAndroid-4.6.25.apk",
+    "sha256": "1947cc54dd9eacd2cca78faaaee95229f212f8ea4245bff3420c59bb6e0baf47",
+    "size": 30423011,
+    "file": "ExamAndroid-4.6.25.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.24.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.25.apk"
     ]
   }
 }
