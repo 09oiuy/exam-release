@@ -128,6 +128,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
         <div>
           <div class="os">Windows 电脑版</div>
           <div class="size">.exe 安装包 · 支持 Win10/11 · 覆盖安装不丢数据</div>
+          <div class="size" style="margin-top:2px"><a id="mirror-win" href="#" rel="noopener" style="display:none">备用镜像下载</a></div>
         </div>
         <a class="btn btn-primary" id="card-win" href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">下载</a>
       </div>
@@ -135,6 +136,7 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
         <div>
           <div class="os">Android 手机版</div>
           <div class="size">.apk 离线安装包 · 支持安卓手机/平板</div>
+          <div class="size" style="margin-top:2px"><a id="mirror-apk" href="#" rel="noopener" style="display:none">备用镜像下载</a></div>
         </div>
         <a class="btn btn-green" id="card-apk" href="https://github.com/09oiuy/exam-release/releases/latest" target="_blank" rel="noopener">下载</a>
       </div>
@@ -345,16 +347,25 @@ code{background:#f0f2f8;padding:1px 6px;border-radius:6px;font-size:13px}
   var FALLBACK = 'https://github.com/09oiuy/exam-release/releases/latest';
   var VER = '4.6.29';
   function setHref(id, url){ var el=document.getElementById(id); if(el && url){ el.href=url; } }
+  function setMirror(id, url){
+    var el=document.getElementById(id);
+    if(el && url){ el.href=url; el.style.display='inline'; }
+  }
   fetch('https://api.github.com/repos/09oiuy/exam-release/releases/latest', {headers:{'Accept':'application/vnd.github+json'}})
     .then(function(r){ if(!r.ok) throw new Error('api'); return r.json(); })
     .then(function(rel){
       if(rel.tag_name){ VER = rel.tag_name.replace(/^v/,''); var v=document.getElementById('latest-ver'); if(v){ v.textContent='v'+VER; } }
       var MIRROR='https://09oiuy.github.io/exam-release/download/';
+      var winUrl='', winMirror='', apkUrl='', apkMirror='';
       (rel.assets||[]).forEach(function(a){
         var n=(a.name||'').toLowerCase();
-        if(n.endsWith('.exe')){ var m=MIRROR+a.name; setHref('btn-win',m); setHref('card-win',m); }
-        if(n.endsWith('.apk')){ var m=MIRROR+a.name; setHref('btn-apk',m); setHref('card-apk',m); }
+        var official=a.browser_download_url || (MIRROR+a.name);
+        var mirror=MIRROR+a.name;
+        if(n.endsWith('.exe')){ winUrl=official; winMirror=mirror; }
+        if(n.endsWith('.apk')){ apkUrl=official; apkMirror=mirror; }
       });
+      if(winUrl){ setHref('btn-win',winUrl); setHref('card-win',winUrl); setMirror('mirror-win',winMirror); }
+      if(apkUrl){ setHref('btn-apk',apkUrl); setHref('card-apk',apkUrl); setMirror('mirror-apk',apkMirror); }
     })
     .catch(function(){ /* 保留发布页兜底链接 */ });
 })();
