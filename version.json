@@ -1,28 +1,28 @@
 {
-  "version": "4.6.29",
-  "note": "· 反馈邮件授权码内置绑定，提交反馈自动发送到作者邮箱，无需在手机或电脑端手动填写授权码",
-  "published_at": "2026-12-29T09:21:59Z",
+  "version": "4.6.30",
+  "note": "· AI 题目解析更完整：按考点、逐项选项分析、答案依据、易错提醒分点讲解，讲解更贴近老师讲评\n· 练习与考试中途退出自动保存作答草稿，下次进入可继续上次未完成的题目，交卷后自动清除草稿",
+  "published_at": "2026-12-29T10:22:58Z",
   "windows": {
-    "version": "4.6.29",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.29/ExamSetup-4.6.29.exe",
-    "sha256": "4c03658a11c0913595b6898ce709032bd8eeb32e39d5cd70c1511a2242b4f31d",
-    "size": 23975106,
-    "file": "ExamSetup-4.6.29.exe",
+    "version": "4.6.30",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.30/ExamSetup-4.6.30.exe",
+    "sha256": "2104f3559516a7ea45ace781317c6ac494d7a890b7b9380f29f2ae0c5e3539a9",
+    "size": 23976579,
+    "file": "ExamSetup-4.6.30.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.29.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.30.exe"
     ]
   },
   "android": {
-    "version": "4.6.29",
-    "versionCode": 4629,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.29/ExamAndroid-4.6.29.apk",
-    "sha256": "68303ccd284a79da1e3a01281653c879f32416accc8389b92d872b2a650f56dd",
-    "size": 30439451,
-    "file": "ExamAndroid-4.6.29.apk",
+    "version": "4.6.30",
+    "versionCode": 4630,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.30/ExamAndroid-4.6.30.apk",
+    "sha256": "73a538b90e204d72a63786977606b02a8ff66f8a8a2adfe47ecfe70efef54b9e",
+    "size": 30439455,
+    "file": "ExamAndroid-4.6.30.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.29.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.30.apk"
     ]
   }
 }
