@@ -1,28 +1,28 @@
 {
-  "version": "4.6.26",
-  "note": "· 修复手机端离线模型已下载后仍提示下载的问题：模型在本机即不再弹出下载入口，对话时自动加载；强化模型文件校验，清理下载中断残留",
-  "published_at": "2026-12-29T08:25:22Z",
+  "version": "4.6.27",
+  "note": "· 手机端 AI 聊天页进一步铺满屏幕：聊天卡片、消息区与输入框拉满整屏，气泡加宽，消除四周留白\n· 帮助与反馈提交后通过 SMTP 自动同步到作者邮箱（授权码仅存本机，未配置时反馈仍保存在本地）",
+  "published_at": "2026-12-29T08:44:35Z",
   "windows": {
-    "version": "4.6.26",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.26/ExamSetup-4.6.26.exe",
-    "sha256": "5106492a7208c269b747989c7c4991c729fcf46bd91e666a3d9499fdf2f301bc",
-    "size": 23944416,
-    "file": "ExamSetup-4.6.26.exe",
+    "version": "4.6.27",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.27/ExamSetup-4.6.27.exe",
+    "sha256": "ddbc63a3d8306526528977afb363a6c66c1c09d4eafc900217d69b52e69f6ab1",
+    "size": 23972564,
+    "file": "ExamSetup-4.6.27.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.26.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.27.exe"
     ]
   },
   "android": {
-    "version": "4.6.26",
-    "versionCode": 4626,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.26/ExamAndroid-4.6.26.apk",
-    "sha256": "0edd4d805ac38675061d36c14452e4c2be0a4aaa3c883a0f5cff2fb1224632f1",
-    "size": 30422963,
-    "file": "ExamAndroid-4.6.26.apk",
+    "version": "4.6.27",
+    "versionCode": 4627,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.27/ExamAndroid-4.6.27.apk",
+    "sha256": "13cca5a692eca41ec91653185173726f7772beae781dbfce2e9fb7fe72da9861",
+    "size": 30439275,
+    "file": "ExamAndroid-4.6.27.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.26.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.27.apk"
     ]
   }
 }
