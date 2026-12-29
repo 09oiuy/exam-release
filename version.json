@@ -1,28 +1,28 @@
 {
-  "version": "4.6.23",
-  "note": "· 「我的 → 帮助与反馈」新增联系作者邮箱，问题可发邮件反馈，支持一键复制邮箱地址",
-  "published_at": "2026-12-29T07:28:13Z",
+  "version": "4.6.24",
+  "note": "· 优化手机端练习结果回顾列表：题目与题号、题型分行显示，题干两行展示并加大间距，缓解拥挤与文字截断",
+  "published_at": "2026-12-29T07:39:10Z",
   "windows": {
-    "version": "4.6.23",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.23/ExamSetup-4.6.23.exe",
-    "sha256": "2b285f3c3c701d06cea822d42b7229e435cc68c1cf62c0ab41a9ab631968b1df",
-    "size": 23943269,
-    "file": "ExamSetup-4.6.23.exe",
+    "version": "4.6.24",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.24/ExamSetup-4.6.24.exe",
+    "sha256": "9196e9e94dde1ae755a455ffb31c655915721e9d10f2d29064100953180448c1",
+    "size": 23945935,
+    "file": "ExamSetup-4.6.24.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.23.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.24.exe"
     ]
   },
   "android": {
-    "version": "4.6.23",
-    "versionCode": 4623,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.23/ExamAndroid-4.6.23.apk",
-    "sha256": "19d6373a50d0786c0f1560730657ddc92ae5ebab9d95935eff25ccca6317de42",
-    "size": 30423011,
-    "file": "ExamAndroid-4.6.23.apk",
+    "version": "4.6.24",
+    "versionCode": 4624,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.24/ExamAndroid-4.6.24.apk",
+    "sha256": "4c17abe35a1195175eabcbbddec2d7d47bf6563c66d7980f39160732804ab350",
+    "size": 30423007,
+    "file": "ExamAndroid-4.6.24.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.23.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.24.apk"
     ]
   }
 }
