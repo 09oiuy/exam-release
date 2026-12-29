@@ -1,28 +1,28 @@
 {
-  "version": "4.6.21",
-  "note": "· 移除 AI 助手页重复的「模型设置」按钮，AI 模型配置统一从「我的 → AI 模型」进入，避免两处入口重复",
-  "published_at": "2026-12-28T13:19:20Z",
+  "version": "4.6.22",
+  "note": "· 手机端新增端侧离线小模型：首次可在 AI 页下载约 400MB 离线模型，下载后无需联网即可问答；本地模型不可用时自动回退云端 AI 或离线兜底",
+  "published_at": "2026-12-29T07:12:16Z",
   "windows": {
-    "version": "4.6.21",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.21/ExamSetup-4.6.21.exe",
-    "sha256": "75828646de300b9fafa831dd73898124cbab8e97ddbb5ed8575ac71bd62cd16a",
-    "size": 23947328,
-    "file": "ExamSetup-4.6.21.exe",
+    "version": "4.6.22",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.22/ExamSetup-4.6.22.exe",
+    "sha256": "65939410401094cb87567cb55881518baa649c7ad8bbcdc46436f2a69703b43a",
+    "size": 23947195,
+    "file": "ExamSetup-4.6.22.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.21.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.22.exe"
     ]
   },
   "android": {
-    "version": "4.6.21",
-    "versionCode": 4621,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.21/ExamAndroid-4.6.21.apk",
-    "sha256": "7292cc751bab98017000c246dca79e7b0988be243de1c65b67ed45d0f4ead6e2",
-    "size": 22758057,
-    "file": "ExamAndroid-4.6.21.apk",
+    "version": "4.6.22",
+    "versionCode": 4622,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.22/ExamAndroid-4.6.22.apk",
+    "sha256": "7f0f27737e4280dec2c38b73260f3bc5bc430e6cb70a2442caf1b116e82856c7",
+    "size": 30423007,
+    "file": "ExamAndroid-4.6.22.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.21.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.22.apk"
     ]
   }
 }
