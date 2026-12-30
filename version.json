@@ -1,28 +1,28 @@
 {
-  "version": "4.6.31",
-  "note": "刷题模考系统 v4.6.31 更新",
-  "published_at": "2026-12-30T12:56:53Z",
+  "version": "4.6.32",
+  "note": "· 确认、提示与输入框改为应用内弹窗，不再弹出带本机 127.0.0.1 网址的系统对话框（手机与电脑端一致）",
+  "published_at": "2026-12-30T14:36:05Z",
   "windows": {
-    "version": "4.6.31",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.31/ExamSetup-4.6.31.exe",
-    "sha256": "293b9e2f477060cba8a3808b06217649226c61298416889e784b49443501db7c",
-    "size": 23985393,
-    "file": "ExamSetup-4.6.31.exe",
+    "version": "4.6.32",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.32/ExamSetup-4.6.32.exe",
+    "sha256": "79804811c3448807b1cd31b9c1178668ab5ea45e00a33a752552fd33afce3a7e",
+    "size": 23988294,
+    "file": "ExamSetup-4.6.32.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.31.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.32.exe"
     ]
   },
   "android": {
-    "version": "4.6.31",
-    "versionCode": 4631,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.31/ExamAndroid-4.6.31.apk",
-    "sha256": "ab4da6666733e821eb5dbb72cbf176758dd475ea7ec43dad65d62ce998af48e2",
-    "size": 30451011,
-    "file": "ExamAndroid-4.6.31.apk",
+    "version": "4.6.32",
+    "versionCode": 4632,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.32/ExamAndroid-4.6.32.apk",
+    "sha256": "e26470890d7b717e7a306c057923f163d165471f5e173f41cc1f75038d83d7f0",
+    "size": 30451003,
+    "file": "ExamAndroid-4.6.32.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.31.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.32.apk"
     ]
   }
 }
