@@ -1,28 +1,28 @@
 {
-  "version": "4.6.32",
-  "note": "· 确认、提示与输入框改为应用内弹窗，不再弹出带本机 127.0.0.1 网址的系统对话框（手机与电脑端一致）",
-  "published_at": "2026-12-30T14:36:05Z",
+  "version": "4.6.33",
+  "note": "· 手机安卓端导航栏调整到页面最底部，底部固定并适配全面屏安全区，桌面端顶部导航与侧栏布局保持不变",
+  "published_at": "2026-12-31T15:08:58Z",
   "windows": {
-    "version": "4.6.32",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.32/ExamSetup-4.6.32.exe",
-    "sha256": "79804811c3448807b1cd31b9c1178668ab5ea45e00a33a752552fd33afce3a7e",
-    "size": 23988294,
-    "file": "ExamSetup-4.6.32.exe",
+    "version": "4.6.33",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.33/ExamSetup-4.6.33.exe",
+    "sha256": "1abd7850ef04c64cf1759818f2cfb93e8453650d8d73fb6230a77ce077546ae7",
+    "size": 23986580,
+    "file": "ExamSetup-4.6.33.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.32.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.33.exe"
     ]
   },
   "android": {
-    "version": "4.6.32",
-    "versionCode": 4632,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.32/ExamAndroid-4.6.32.apk",
-    "sha256": "e26470890d7b717e7a306c057923f163d165471f5e173f41cc1f75038d83d7f0",
-    "size": 30451003,
-    "file": "ExamAndroid-4.6.32.apk",
+    "version": "4.6.33",
+    "versionCode": 4633,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.33/ExamAndroid-4.6.33.apk",
+    "sha256": "3a2b7d5109c3b4d235a8b80ec2e98b490148b6b350eb1581a8151926499fab42",
+    "size": 30451011,
+    "file": "ExamAndroid-4.6.33.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.32.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.33.apk"
     ]
   }
 }
