@@ -1,28 +1,28 @@
 {
-  "version": "4.6.33",
-  "note": "· 手机安卓端导航栏调整到页面最底部，底部固定并适配全面屏安全区，桌面端顶部导航与侧栏布局保持不变",
-  "published_at": "2026-12-31T15:08:58Z",
+  "version": "4.6.34",
+  "note": "· 新版本检测到后启动即自动弹窗提示更新，不再被“跳过此版本”记忆拦截，每次启动有新版都会主动提醒\n· 更新弹窗移除“跳过此版本”按钮，并清除历史已跳过的版本记录，避免误点后不再收到更新提醒",
+  "published_at": "2026-12-31T16:22:15Z",
   "windows": {
-    "version": "4.6.33",
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.33/ExamSetup-4.6.33.exe",
-    "sha256": "1abd7850ef04c64cf1759818f2cfb93e8453650d8d73fb6230a77ce077546ae7",
-    "size": 23986580,
-    "file": "ExamSetup-4.6.33.exe",
+    "version": "4.6.34",
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.34/ExamSetup-4.6.34.exe",
+    "sha256": "7cc9e3b1adac430b0cda5c40f3b65dbc823f189d631a2e5b23d1e18cc88340f3",
+    "size": 23986927,
+    "file": "ExamSetup-4.6.34.exe",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.33.exe"
+      "https://09oiuy.github.io/exam-release/download/ExamSetup-4.6.34.exe"
     ]
   },
   "android": {
-    "version": "4.6.33",
-    "versionCode": 4633,
-    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.33/ExamAndroid-4.6.33.apk",
-    "sha256": "3a2b7d5109c3b4d235a8b80ec2e98b490148b6b350eb1581a8151926499fab42",
-    "size": 30451011,
-    "file": "ExamAndroid-4.6.33.apk",
+    "version": "4.6.34",
+    "versionCode": 4634,
+    "url": "https://github.com/09oiuy/exam-release/releases/download/v4.6.34/ExamAndroid-4.6.34.apk",
+    "sha256": "bc47c976a618dcd815c3db00275d46f263d7cb9e449bd6a452b7ad32a0f1c34d",
+    "size": 30451007,
+    "file": "ExamAndroid-4.6.34.apk",
     "force": false,
     "mirrors": [
-      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.33.apk"
+      "https://09oiuy.github.io/exam-release/download/ExamAndroid-4.6.34.apk"
     ]
   }
 }
